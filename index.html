@@ -106,7 +106,7 @@ body::before{content:'';position:fixed;inset:0;background-image:url("data:image/
 #back-top:hover{border-color:var(--accent);color:var(--accent-ink, var(--accent));box-shadow:0 4px 20px rgba(0,153,170,0.15);}
 
 /* 12. Copy-citation button */
-.pub-cite-btn{display:inline-flex;align-items:center;gap:5px;margin-top:7px;margin-left:12px;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);background:none;border:1px solid var(--border);padding:2px 8px;cursor:pointer;transition:color 0.2s,border-color 0.2s;font-family:'DM Mono',monospace;}
+.pub-cite-btn{display:inline-flex;align-items:center;gap:5px;margin-top:7px;margin-left:12px;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);background:none;border:1px solid var(--border);padding:2px 8px;cursor:pointer;transition:color 0.2s,border-color 0.2s;font-family:'DM Mono',monospace;}
 .pub-cite-btn:hover{color:var(--accent-ink, var(--accent));border-color:var(--accent);}
 .pub-cite-btn.copied{color:#2d8a4e;border-color:rgba(45,138,78,0.4);}
 .pub-cite-btn svg{flex-shrink:0;}
@@ -128,13 +128,13 @@ section{padding:72px 0;border-top:1px solid var(--border);}
 .hero-subtitle{font-size:clamp(13px,2vw,16px);color:var(--mid);margin-top:28px;max-width:540px;line-height:1.9;}
 .hero-meta{margin-top:40px;display:flex;gap:40px;flex-wrap:wrap;}
 .hero-meta-item{display:flex;flex-direction:column;gap:4px;}
-.hero-meta-label{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);}
+.hero-meta-label{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);}
 .hero-meta-value{font-size:13px;color:var(--text);}
 .hero-meta-value a{color:var(--accent-ink, var(--accent));text-decoration:none;}
 
 /* Affiliations logo strip */
 .affil-row{margin-top:32px;}
-.affil-label{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.affil-label{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
 .affil-strip{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;padding:10px 6px 4px 0;overflow-x:auto;scrollbar-width:none;}
 .affil-strip::-webkit-scrollbar{display:none;}
 .affil-strip a{text-decoration:none;}
@@ -205,11 +205,11 @@ html[data-theme="dark"] .affil-item:hover,html[data-theme="dark"] .affil-item.cu
 .tile-static.has-thumb .tile-placeholder{display:none;}
 .tile-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;}
 .tile-placeholder svg{opacity:0.35;}
-.tile-placeholder-label{font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.4);text-align:center;padding:0 10px;line-height:1.5;}
+.tile-placeholder-label{font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.4);text-align:center;padding:0 10px;line-height:1.5;}
 .tile-gif{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity 0.4s ease;pointer-events:none;}
 .showcase-tile:hover .tile-gif{opacity:1;}
 .tile-gif img{width:100%;height:100%;object-fit:cover;display:block;}
-.tile-num{position:absolute;top:10px;left:11px;font-size:10px;letter-spacing:0.05em;color:rgba(255,255,255,0.55);z-index:4;text-shadow:0 1px 3px rgba(0,0,0,0.6);transition:opacity 0.3s;}
+.tile-num{position:absolute;top:10px;left:11px;font-size:11px;letter-spacing:0.05em;color:rgba(255,255,255,0.55);z-index:4;text-shadow:0 1px 3px rgba(0,0,0,0.6);transition:opacity 0.3s;}
 .showcase-tile:hover .tile-num{opacity:0;}
 .tile-overlay{
   position:absolute;inset:0;z-index:3;
@@ -239,7 +239,7 @@ html[data-theme="dark"] .affil-item:hover,html[data-theme="dark"] .affil-item.cu
 .skill-list{display:flex;flex-direction:column;gap:9px;}
 .skill-tag{padding:9px 15px;border:1px solid var(--border);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--mid);display:flex;justify-content:space-between;align-items:center;transition:border-color 0.3s,color 0.3s,background 0.3s;background:var(--surface);}
 .skill-tag:hover{border-color:var(--accent);color:var(--accent-ink, var(--accent));background:rgba(0,153,170,0.04);}
-.skill-tag span{color:var(--muted);font-size:10px;}
+.skill-tag span{color:var(--muted);font-size:11px;}
 
 /* NEWS */
 .news-section{padding:52px 0;}
@@ -253,14 +253,14 @@ html[data-theme="dark"] .affil-item:hover,html[data-theme="dark"] .affil-item.cu
 .news-dot.talk{background:#2d8a4e;}
 .news-dot.misc{background:var(--muted);}
 .news-content{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;}
-.news-tag{display:inline-block;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;padding:1px 6px;border:1px solid currentColor;flex-shrink:0;}
+.news-tag{display:inline-block;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;padding:1px 6px;border:1px solid currentColor;flex-shrink:0;}
 .news-tag.chair{color:var(--accent2-ink, var(--accent2));}
 .news-tag.talk{color:#2d8a4e;}
 .news-tag.misc{color:var(--mid);}
 .news-headline{font-size:12px;color:var(--text);}
 .news-sub{font-size:11px;color:var(--muted);margin-left:auto;white-space:nowrap;}
 .news-toggle-row{display:flex;justify-content:center;padding-top:12px;}
-.news-toggle-btn{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);background:none;border:1px solid var(--border);padding:6px 16px;cursor:pointer;transition:all 0.2s;font-family:inherit;}
+.news-toggle-btn{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);background:none;border:1px solid var(--border);padding:6px 16px;cursor:pointer;transition:all 0.2s;font-family:inherit;}
 .news-toggle-btn:hover{color:var(--accent-ink, var(--accent));border-color:var(--accent);}
 .news-sub a{color:var(--accent-ink, var(--accent));text-decoration:none;}
 
@@ -269,10 +269,10 @@ html[data-theme="dark"] .affil-item:hover,html[data-theme="dark"] .affil-item.cu
 .pub-item{padding:22px 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:140px 70px 1fr;gap:18px;align-items:start;}
 .pub-item:hover .pub-title{color:var(--accent-ink, var(--accent));}
 .pub-title a{color:inherit;text-decoration:none;transition:color 0.2s;}
-.pub-link{display:inline-block;margin-top:7px;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent-ink, var(--accent));text-decoration:none;border-bottom:1px solid rgba(0,153,170,0.35);padding-bottom:1px;}
+.pub-link{display:inline-block;margin-top:7px;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent-ink, var(--accent));text-decoration:none;border-bottom:1px solid rgba(0,153,170,0.35);padding-bottom:1px;}
 .pub-year{font-size:12px;color:var(--muted);padding-top:4px;}
-.pub-venue{display:inline-block;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent2-ink, var(--accent2));margin-bottom:6px;padding:2px 8px;border:1px solid rgba(201,120,0,0.35);}
-.pub-cat{display:inline-block;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;margin-right:6px;padding:2px 7px;border:1px solid;}
+.pub-venue{display:inline-block;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent2-ink, var(--accent2));margin-bottom:6px;padding:2px 8px;border:1px solid rgba(201,120,0,0.35);}
+.pub-cat{display:inline-block;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;margin-right:6px;padding:2px 7px;border:1px solid;}
 .pub-cat-journal{color:#4aaa60;border-color:rgba(74,170,96,0.4);}
 .pub-cat-paper{color:#0099aa;border-color:rgba(0,153,170,0.4);}
 .pub-cat-poster{color:#9d6fc4;border-color:rgba(157,111,196,0.4);}
@@ -295,11 +295,11 @@ html[data-theme="dark"] .affil-item:hover,html[data-theme="dark"] .affil-item.cu
 .exp-item{padding:26px 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:170px 1fr;gap:22px;}
 [id^="exp-"]{scroll-margin-top:88px;}
 .exp-period{font-size:11px;color:var(--muted);padding-top:4px;line-height:1.8;}
-.exp-period .dur{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-ink, var(--accent));display:block;margin-top:2px;}
+.exp-period .dur{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-ink, var(--accent));display:block;margin-top:2px;}
 .exp-logos{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:20px;}
 .exp-logo-main{height:60px;width:auto;max-width:150px;object-fit:contain;background:#fff;border-radius:7px;padding:9px 12px;box-shadow:0 3px 12px var(--shadow);}
 .exp-logo-sub{height:32px;width:auto;max-width:110px;object-fit:contain;background:#fff;border-radius:5px;padding:5px 8px;box-shadow:0 2px 8px var(--shadow);}
-.exp-org{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--accent-ink, var(--accent));margin-bottom:5px;}
+.exp-org{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--accent-ink, var(--accent));margin-bottom:5px;}
 .exp-desc .li-logo{height:13px;width:13px;object-fit:contain;background:#fff;border-radius:3px;padding:1px;vertical-align:middle;margin-right:6px;box-shadow:0 1px 3px var(--shadow);}
 .exp-role{font-family:'Fraunces',serif;font-size:19px;font-weight:300;margin-bottom:7px;color:var(--text);}
 .exp-desc{font-size:12px;color:var(--mid);line-height:1.8;max-width:520px;}
@@ -314,7 +314,7 @@ html[data-theme="dark"] .affil-item:hover,html[data-theme="dark"] .affil-item.cu
 .review-item:hover{border-color:rgba(0,153,170,0.35);box-shadow:0 2px 14px rgba(0,153,170,0.07);}
 .review-venue{font-family:'Fraunces',serif;font-size:15px;font-weight:300;color:var(--text);}
 .review-meta{font-size:11px;color:var(--muted);}
-.review-years{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent2-ink, var(--accent2));}
+.review-years{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent2-ink, var(--accent2));}
 /* session chair highlight */
 .review-item.chair-item{border-color:rgba(201,120,0,0.3);}
 .review-item.chair-item .review-venue{color:var(--accent2-ink, var(--accent2));}
@@ -323,13 +323,13 @@ html[data-theme="dark"] .affil-item:hover,html[data-theme="dark"] .affil-item.cu
 .teaching-intro{font-size:13px;color:var(--mid);line-height:1.9;max-width:600px;margin-bottom:40px;}
 .teaching-block{margin-bottom:48px;}
 .teaching-block:last-child{margin-bottom:0;}
-.teaching-org{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-ink, var(--accent));margin-bottom:16px;display:flex;align-items:center;gap:14px;}
+.teaching-org{font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-ink, var(--accent));margin-bottom:16px;display:flex;align-items:center;gap:14px;}
 .teaching-org::after{content:'';flex:1;height:1px;background:var(--border);}
 .course-list{display:flex;flex-direction:column;}
 .course-item{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--border);}
 .course-item:last-child{border-bottom:none;}
 .course-name{font-size:12px;color:var(--text);}
-.course-level{font-size:10px;color:var(--muted);letter-spacing:0.04em;}
+.course-level{font-size:11px;color:var(--muted);letter-spacing:0.04em;}
 /* teaching philosophy blurb */
 .teaching-quote{margin-top:36px;padding:20px 24px;border-left:3px solid var(--accent);background:rgba(0,153,170,0.03);font-size:13px;color:var(--mid);line-height:1.9;font-style:italic;max-width:640px;}
 .teaching-quote cite{display:block;margin-top:10px;font-size:11px;font-style:normal;color:var(--muted);letter-spacing:0.05em;}
@@ -382,14 +382,14 @@ section.revealed, .showcase-section.revealed{
 .contact-photo-frame:hover>img{transform:scale(1.03);}
 .contact-photo-ph{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;}
 .contact-photo-ph svg{opacity:0.4;}
-.contact-photo-ph span{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;text-align:center;padding:0 12px;}
-.contact-caption{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-top:10px;}
+.contact-photo-ph span{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;text-align:center;padding:0 12px;}
+.contact-caption{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-top:10px;}
 .contact-blurb{font-family:'Fraunces',serif;font-size:clamp(18px,2.5vw,28px);font-weight:300;line-height:1.35;color:var(--mid);margin-bottom:22px;}
 .contact-blurb em{color:var(--accent-ink, var(--accent));font-style:italic;}
 .contact-links{display:flex;flex-direction:column;gap:9px;}
 .contact-link{display:flex;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--border);color:var(--mid);text-decoration:none;font-size:12px;letter-spacing:0.08em;background:var(--surface);transition:border-color 0.3s,color 0.3s,box-shadow 0.3s;}
 .contact-link:hover{border-color:var(--accent);color:var(--accent-ink, var(--accent));box-shadow:0 2px 16px rgba(0,153,170,0.1);}
-.contact-link-label{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-left:auto;}
+.contact-link-label{font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-left:auto;}
 
 footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px;}
 
@@ -409,12 +409,12 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
   font-family:'Fraunces',serif;font-size:28px;font-weight:300;
   color:var(--accent-ink, var(--accent));letter-spacing:-0.02em;line-height:1;
 }
-.stat-label{font-size:9px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);}
+.stat-label{font-size:10.5px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);}
 
 /* ── Topic filter pills on showcase ── */
 .filter-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px;}
 .filter-pill{
-  font-size:10px;letter-spacing:0.1em;text-transform:uppercase;
+  font-size:11px;letter-spacing:0.1em;text-transform:uppercase;
   padding:5px 12px;border:1px solid var(--border);
   background:var(--surface);color:var(--muted);
   cursor:pointer;transition:all 0.2s;user-select:none;
@@ -426,7 +426,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 /* ── Category filter pills on Publications (separate from the showcase
    ones above so clicking one never resets the other) ── */
 .pub-filter-pill{
-  font-size:10px;letter-spacing:0.1em;text-transform:uppercase;
+  font-size:11px;letter-spacing:0.1em;text-transform:uppercase;
   padding:5px 12px;border:1px solid var(--border);
   background:var(--surface);color:var(--muted);
   cursor:pointer;transition:all 0.2s;user-select:none;
@@ -434,7 +434,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 }
 .pub-filter-pill:hover{border-color:var(--accent);color:var(--accent-ink, var(--accent));}
 .pub-filter-pill.active{background:var(--accent);border-color:var(--accent);color:#fff;}
-.pub-filter-count{font-size:9px;opacity:0.7;}
+.pub-filter-count{font-size:10.5px;opacity:0.7;}
 .pub-item.hidden{display:none;}
 
 /* ── Video lab section ── */
@@ -445,7 +445,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
   padding:12px 16px;border:1px dashed var(--border);
   margin-bottom:36px;line-height:1.7;
 }
-.video-lab-hint code{color:var(--accent-ink, var(--accent));font-size:10px;letter-spacing:0.05em;}
+.video-lab-hint code{color:var(--accent-ink, var(--accent));font-size:11px;letter-spacing:0.05em;}
 .video-grid-lab{
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -477,7 +477,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 }
 .video-card-ph svg{opacity:0.25;}
 .video-card-ph-label{
-  font-size:9px;letter-spacing:0.14em;text-transform:uppercase;
+  font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;
   color:rgba(255,255,255,0.3);text-align:center;padding:0 12px;line-height:1.6;
 }
 .video-card-info{
@@ -485,9 +485,9 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
   background:var(--surface);border-top:1px solid var(--border);
 }
 .video-card-title{font-size:12px;color:var(--text);margin-bottom:3px;}
-.video-card-meta{font-size:10px;color:var(--muted);letter-spacing:0.04em;}
+.video-card-meta{font-size:11px;color:var(--muted);letter-spacing:0.04em;}
 .video-card-tag{
-  display:inline-block;font-size:9px;letter-spacing:0.12em;text-transform:uppercase;
+  display:inline-block;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;
   padding:1px 6px;border:1px solid rgba(0,153,170,0.35);color:var(--accent-ink, var(--accent));
   margin-top:4px;
 }
@@ -554,7 +554,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 /* Award badges on publications */
 .pub-award{
   display:inline-flex;align-items:center;gap:5px;
-  font-size:9px;letter-spacing:0.12em;text-transform:uppercase;
+  font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;
   padding:2px 8px;margin-left:8px;
   background:rgba(201,120,0,0.08);
   border:1px solid rgba(201,120,0,0.35);
@@ -599,9 +599,9 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
   .hero h1{font-size:32px;}
   .about-grid,.contact-grid{grid-template-columns:1fr;}
   a{text-decoration:none;}
-  a[href]::after{content:" (" attr(href) ")";font-size:9px;color:#666;}
+  a[href]::after{content:" (" attr(href) ")";font-size:10.5px;color:#666;}
   a[href^="#"]::after,a[href^="mailto"]::after{content:"";}
-  footer{font-size:10px;}
+  footer{font-size:11px;}
 }
 ::selection{background:var(--accent);color:#fff;}
 
@@ -644,6 +644,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 .about-text strong,.exp-desc strong{font-weight:600;}
 .tile-overlay{background:linear-gradient(to top,rgba(6,13,21,0.9) 0%,rgba(6,13,21,0.55) 45%,transparent 80%);}
 .tile-label{font-size:11.5px;}
+.wip-icon{display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--accent) 6%,var(--surface));}
 </style>
 </head>
 <body>
@@ -685,10 +686,6 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
         <span class="hero-meta-label">Languages</span>
         <span class="hero-meta-value">French · English · Japanese (N1) · Italian</span>
       </div>
-      <div class="hero-meta-item">
-        <span class="hero-meta-label">Scholar</span>
-        <span class="hero-meta-value"><a href="https://scholar.google.com/citations?user=GC2dxjQAAAAJ" target="_blank">Google Scholar ↗</a></span>
-      </div>
     </div>
     <!-- Social presence row -->
     <div class="social-row fade-in">
@@ -717,7 +714,6 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
         GitHub
       </a>
     </div>
-    <div class="hero-scroll"><div class="hero-scroll-line"></div>Scroll to explore</div>
   </div>
 </div>
 
@@ -922,12 +918,10 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
     <div class="skill-list">
       <div class="skill-tag">Teleoperation &amp; Haptic Control <span>Core</span></div>
       <div class="skill-tag">Human Impedance Estimation <span>Core</span></div>
+      <div class="skill-tag">Humanoid &amp; Multi-Robot Control <span>Core</span></div>
       <div class="skill-tag">Embodied / Supernumerary Robotics <span>Core</span></div>
-      <div class="skill-tag">Learning from Demonstration <span>Applied</span></div>
-      <div class="skill-tag">Computer Vision · OpenCV · YOLO <span>Applied</span></div>
-      <div class="skill-tag">CNN · LSTM · TensorFlow <span>Applied</span></div>
-      <div class="skill-tag">ROS2 · MuJoCo · Isaac Sim <span>Tools</span></div>
-      <div class="skill-tag">C/C++ · Python · Docker · Git <span>Tools</span></div>
+      <div class="skill-tag">Learning from Demonstration · VLA <span>Applied</span></div>
+      <div class="skill-tag">ROS 2 · MuJoCo · Isaac Lab <span>Tools</span></div>
       <div class="skill-tag">PCB Design · Pneumatics · 3D Print <span>Hardware</span></div>
     </div>
   </div>
@@ -1004,7 +998,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
         <div class="pub-venue"><span class="pub-cat pub-cat-paper">Paper</span>IEEE-RAS Humanoids 2026 — Santa Clara, CA, USA</div>
         <div class="pub-title"><a href="projects/3arm.html">MESSPa: A Multi-modal Embodiment Stimulation Shoulder Pad for Preserving the Sense of Agency in a Detachable Robotic Arm</a></div>
         <div class="pub-authors">V. Vimolmongkolporn, <strong>G. Gourmelen</strong>, Y. Iwasaki, H. Iwata · Waseda University</div>
-        <a href="https://guillaumegourmelen.github.io/messpa/" target="_blank" class="pub-link">Project page ↗</a> <a href="https://arxiv.org/abs/2611.00509" target="_blank" class="pub-link">Preprint · arXiv:2611.00509 ↗</a> <a href="assets/pdf/MESSPa_Humanoids2026_poster.pdf" target="_blank" class="pub-link">Poster (PDF) ↗</a> <a href="https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ProgramAtAGlanceWeb.html#wi12" target="_blank" class="pub-link">Presented Dec 9 · Interactive session WI12 ↗</a> <a href="https://2025.worldhaptics.org/work-in-progress-papers/" target="_blank" class="pub-link">Also presented as a poster at IEEE World Haptics 2025 (WHC 2025), Suwon, no. WP1.25 ↗</a> <a href="https://ac.rsj-web.org/2024/" target="_blank" class="pub-link">Also presented at RSJ2024 (national conference, Japan), no. 2G2-02 ↗</a> <span style="color:var(--muted);font-size:11px;">(RSJ proceedings, members-only)</span>
+        <a href="https://guillaumegourmelen.github.io/messpa/" target="_blank" class="pub-link">Project page ↗</a> <a href="https://arxiv.org/abs/2611.00509" target="_blank" class="pub-link">Preprint · arXiv:2611.00509 ↗</a> <a href="assets/pdf/MESSPa_Humanoids2026_poster.pdf" target="_blank" class="pub-link">Poster (PDF) ↗</a> <a href="projects/3arm.html" class="pub-link">Earlier versions: WHC 2025 · RSJ2024 →</a>
         <button class="pub-cite-btn" onclick="copyCite(this,'@inproceedings{vimolmongkolporn2026messpa,\n  author={Vimolmongkolporn, V. and Gourmelen, G. and Iwasaki, Y. and Iwata, H.},\n  title={MESSPa: A Multi-modal Embodiment Stimulation Shoulder Pad for Preserving the Sense of Agency in a Detachable Robotic Arm},\n  booktitle={IEEE-RAS International Conference on Humanoid Robots (Humanoids)},\n  year={2026}\n}')"><svg width="11" height="11" viewBox="0 0 14 14" fill="none"><rect x="1" y="4" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.2"/><path d="M4 4V2a1 1 0 011-1h7a1 1 0 011 1v7a1 1 0 01-1 1h-2" stroke="currentColor" stroke-width="1.2"/></svg>BibTeX</button>
       </div>
     </div>
@@ -1036,7 +1030,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
         <div class="pub-venue"><span class="pub-cat pub-cat-paper">Paper</span>ACM UIST 2026 — Detroit, MI, USA</div>
         <div class="pub-title"><a href="projects/body-sublimation.html">Body Sublimation: Designing State-Changing Extended Hand for Out-of-Reach Object Manipulation</a></div>
         <div class="pub-authors">M. Ohta, R. Ban (co-first), H. Nii, <strong>G. Gourmelen</strong>, T. Narumi, M. Sousa, T. Yoshida, K. Minamizawa · Keio University · <em style="font-style:normal;color:var(--muted);">VRSJ2026 Japanese title: Body Sublimation: XRとロボットによる身体化感覚を保った物体操作のための身体レンダリング手法</em></div>
-        <a href="https://dl.acm.org/doi/10.1145/3830398.3830583" target="_blank" class="pub-link">ACM DL ↗</a> <a href="assets/pdf/VRSJ2026_BodySublimation_poster.pdf" target="_blank" class="pub-link">Also presented as a poster at VRSJ2026, Toyama ↗</a> <a href="https://conference.vrsj.org/ac2026/index.html" target="_blank" class="pub-link">Conference site ↗</a>
+        <a href="https://dl.acm.org/doi/10.1145/3830398.3830583" target="_blank" class="pub-link">ACM DL ↗</a> <a href="assets/pdf/VRSJ2026_BodySublimation_poster.pdf" target="_blank" class="pub-link">Also presented as a poster at VRSJ2026, Toyama ↗</a>
         <button class="pub-cite-btn" onclick="copyCite(this,'@inproceedings{ohta2026bodysublimation,\n  author={Ohta, M. and Ban, R. and Nii, H. and Gourmelen, G. and Narumi, T. and Sousa, M. and Yoshida, T. and Minamizawa, K.},\n  title={Body Sublimation: Designing State-Changing Extended Hand for Out-of-Reach Object Manipulation},\n  booktitle={ACM Symposium on User Interface Software and Technology (UIST)},\n  year={2026}\n}')"><svg width="11" height="11" viewBox="0 0 14 14" fill="none"><rect x="1" y="4" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.2"/><path d="M4 4V2a1 1 0 011-1h7a1 1 0 011 1v7a1 1 0 01-1 1h-2" stroke="currentColor" stroke-width="1.2"/></svg>BibTeX</button>
       </div>
     </div>
@@ -1354,16 +1348,11 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
   </div>
 </section>
 
-<!-- ═══ CV ═══════════════════════════════════════════════════════ -->
-<section id="cv" style="padding:44px 0;border-top:1px solid var(--border);">
-  <div class="section-header"><span class="section-num">07</span><h2 class="section-title">Curriculum Vitae</h2></div>
-  <p class="section-lead" style="color:var(--mid);max-width:600px;">One-page CV: education, positions, grants, and selected publications. <a href="assets/pdf/Gourmelen_CV.pdf" target="_blank" class="link-accent">Download CV (PDF) ↗</a></p>
-</section>
-
-<!-- ═══ TEACHING / TALKS / SERVICE — moved to their own page ══════ -->
+<!-- ═══ CV · TEACHING · SERVICE ═════════════════════════════════ -->
 <section id="service-teaser" style="padding:44px 0;border-top:1px solid var(--border);">
-  <div class="section-header"><span class="section-num">08</span><h2 class="section-title">Teaching, Talks &amp; Service</h2></div>
-  <p class="section-lead" style="color:var(--mid);max-width:600px;">Over 300 hours of university teaching, invited talks, and peer review / chairing work for robotics and HRI conferences. <a href="service.html" class="link-accent">Full details on a dedicated page →</a></p>
+  <div id="cv" class="section-header"><span class="section-num">07</span><h2 class="section-title">CV, Teaching &amp; Service</h2></div>
+  <p class="section-lead" style="color:var(--mid);max-width:600px;">One-page CV with positions, grants, and selected publications: <a href="assets/pdf/Gourmelen_CV.pdf" target="_blank" class="link-accent">Download CV (PDF) ↗</a></p>
+  <p class="section-lead" style="color:var(--mid);max-width:600px;margin-top:10px;">Over 300 hours of university teaching, invited talks, and peer review / chairing for robotics and HRI conferences: <a href="service.html" class="link-accent">Teaching, talks &amp; service →</a></p>
 </section>
 
 <!-- ═══ VIDEO LAB ═══════════════════════════════════════════════
@@ -1372,7 +1361,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
      .video-placeholder below. No local video files needed.
      ════════════════════════════════════════════════════════════ -->
 <section id="video-lab" class="video-lab-section" style="border-top:1px solid var(--border);">
-  <div class="section-header"><span class="section-num">09</span><h2 class="section-title">Lab Videos</h2></div>
+  <div class="section-header"><span class="section-num">08</span><h2 class="section-title">Lab Videos</h2></div>
   <p class="video-lab-intro">Recent experiments, demos, and work-in-progress footage from the lab. Click a card to play.</p>
 
   <div class="video-grid-lab">
@@ -1452,7 +1441,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ WORK IN PROGRESS ════════════════════════════════════════ -->
 <section id="wip" class="wip-section" style="padding:52px 0;">
-  <div class="section-header"><span class="section-num">10</span><h2 class="section-title">Work in Progress</h2></div>
+  <div class="section-header"><span class="section-num">09</span><h2 class="section-title">Work in Progress</h2></div>
   <p class="section-lead" style="color:var(--mid);max-width:600px;margin-bottom:20px;">Current lab work, shown early. Clips and short notes on the <a href="projects/wip.html" class="link-accent">WIP log →</a></p>
   <div class="pub-list">
 
@@ -1469,7 +1458,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
     </div>
 
     <div class="pub-item">
-      <div class="pub-thumb"><div class="pub-thumb-ph"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="1" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="3" fill="var(--muted)" opacity="0.3"/></svg><span>WIP</span></div></div>
+      <div class="pub-thumb wip-icon" aria-hidden="true"><svg viewBox="0 0 86 64" width="86" height="64" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round"><circle cx="43" cy="14" r="5"/><path d="M43 19v20M43 25l-10 8M43 25l10 8M43 39l-7 14M43 39l7 14"/><g opacity="0.55"><path d="M27 31a7 7 0 0 1 0 6M24 29a11 11 0 0 1 0 10"/><path d="M59 31a7 7 0 0 0 0 6M62 29a11 11 0 0 0 0 10"/></g></svg></div>
       <div class="pub-year">2026</div>
       <div><div class="pub-venue" style="border-color:rgba(0,153,170,0.4);color:var(--accent-ink, var(--accent));">Ongoing</div><div class="pub-title"><a href="projects/wip.html#dec-2026" class="link-accent-plain">Full-Body Haptic Feedback from a Humanoid</a></div><div class="pub-authors">Rendering the humanoid's body contacts onto the operator's body · Keio University KMD</div></div>
     </div>
@@ -1481,15 +1470,15 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
     </div>
 
     <div class="pub-item">
-      <div class="pub-thumb"><div class="pub-thumb-ph"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="1" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="3" fill="var(--muted)" opacity="0.3"/></svg><span>WIP</span></div></div>
+      <div class="pub-thumb wip-icon" aria-hidden="true"><svg viewBox="0 0 86 64" width="86" height="64" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round"><rect x="20" y="12" width="46" height="32" rx="2" stroke-dasharray="0"/><path d="M43 44v8M33 52h20"/><g opacity="0.55"><path d="M28 28c4-6 10-9 15-9s11 3 15 9c-4 6-10 9-15 9s-11-3-15-9z"/><circle cx="43" cy="28" r="3.5"/></g></svg></div>
       <div class="pub-year">2026</div>
       <div><div class="pub-venue" style="border-color:rgba(0,153,170,0.4);color:var(--accent-ink, var(--accent));">In Preparation</div><div class="pub-title">Transparent Screen Robotic AI Vision</div><div class="pub-authors"><strong>G. Gourmelen</strong> · Keio University KMD</div></div>
     </div>
 
     <div class="pub-item">
-      <div class="pub-thumb"><div class="pub-thumb-ph"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="1" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="3" fill="var(--muted)" opacity="0.3"/></svg><span>WIP</span></div></div>
+      <div class="pub-thumb"><img src="assets/img/projects/echo-1.jpg" alt="Echocardiography teleoperation robot" loading="lazy" decoding="async"/></div>
       <div class="pub-year">2026</div>
-      <div><div class="pub-venue" style="border-color:rgba(0,153,170,0.4);color:var(--accent-ink, var(--accent));">In Preparation</div><div class="pub-title">Learning from Demonstration for Echocardiography Teleoperation Robot</div><div class="pub-authors"><strong>G. Gourmelen</strong>, H. Iwata · Waseda University / Iwata Lab</div></div>
+      <div><div class="pub-venue" style="border-color:rgba(0,153,170,0.4);color:var(--accent-ink, var(--accent));">In Preparation</div><div class="pub-title"><a href="projects/echo.html" class="link-accent-plain">Learning from Demonstration for Echocardiography Teleoperation Robot</a></div><div class="pub-authors"><strong>G. Gourmelen</strong>, H. Iwata · Waseda University / Iwata Lab</div></div>
     </div>
 
   </div>
@@ -1497,7 +1486,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ CONTACT ══════════════════════════════════════════════════ -->
 <section id="contact">
-  <div class="section-header"><span class="section-num">11</span><h2 class="section-title">Contact</h2></div>
+  <div class="section-header"><span class="section-num">10</span><h2 class="section-title">Contact</h2></div>
   <div class="contact-grid">
     <div>
       <!-- Photo frame: img fills the frame at z-index:1; placeholder SVG at z-index:0 behind it -->
