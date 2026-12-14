@@ -345,6 +345,11 @@ footer a{color:var(--accent-ink, var(--accent));text-decoration:none;}
 .c-hero-sub,.japan-desc,.contact-left p,.contact-fallback p{font-size:15px;line-height:1.75;}
 .service-desc,.expertise-desc,.forwhom-desc,.japan-fact-text,.problem-item span{font-size:14px;line-height:1.7;}
 .proof-outcome{font-size:13px;line-height:1.65;}
+
+/* compact expertise list */
+.exp-compact{display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;}
+.exp-compact .expertise-desc{margin-top:4px;}
+@media(max-width:700px){.exp-compact{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -363,34 +368,15 @@ footer a{color:var(--accent-ink, var(--accent));text-decoration:none;}
 
     <div>
       <div class="c-hero-label">Robotics Consulting · Tokyo, Japan</div>
-      <h1>Your robots need to<br/><em>feel the world.</em></h1>
+      <h1>Robots that work <em>with people.</em></h1>
       <p class="c-hero-sub">
-        I help companies design and build robotic systems that interact physically with humans — with the right <strong>force, compliance, and intent</strong>. From teleoperation architecture to haptic interface design to skill transfer from human experts.
+        I advise companies building robots that interact physically with humans: <strong>teleoperation, haptic feedback, impedance control,</strong> and learning from human demonstration. PhD in robotic control (LIRMM-CNRS), currently Project Assistant Professor at Keio University, with industry experience at Honda Research Institute Japan.
       </p>
-
-      <!-- Problems the company recognises in themselves -->
-      <div class="problem-list">
-        <div class="problem-item">
-          <div class="problem-check"><svg width="9" height="9" viewBox="0 0 9 9" fill="none"><polyline points="1.5,4.5 3.5,7 7.5,2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <span>You're building a teleoperation or avatar system and need the human-side experience to actually feel right</span>
-        </div>
-        <div class="problem-item">
-          <div class="problem-check"><svg width="9" height="9" viewBox="0 0 9 9" fill="none"><polyline points="1.5,4.5 3.5,7 7.5,2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <span>Your robot touches people — in care, surgery, rehabilitation — and rigid position control isn't good enough</span>
-        </div>
-        <div class="problem-item">
-          <div class="problem-check"><svg width="9" height="9" viewBox="0 0 9 9" fill="none"><polyline points="1.5,4.5 3.5,7 7.5,2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <span>You want to capture expert human skill and transfer it to a robotic system — without programming every edge case</span>
-        </div>
-        <div class="problem-item">
-          <div class="problem-check"><svg width="9" height="9" viewBox="0 0 9 9" fill="none"><polyline points="1.5,4.5 3.5,7 7.5,2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <span>You need a technical bridge into Japan's robotics ecosystem — language, culture, and research networks included</span>
-        </div>
-      </div>
+      <p class="c-hero-sub" style="margin-top:14px;">Based in Tokyo. I work in English, French, and Japanese (JLPT N1).</p>
 
       <div class="cta-row">
-        <a href="#contact" class="btn-primary">Describe your challenge</a>
-        <a href="index.html#publications" class="btn-secondary">See my research</a>
+        <a href="#contact" class="btn-primary">Get in touch</a>
+        <a href="index.html" class="btn-secondary">Research profile</a>
       </div>
     </div>
 
@@ -407,6 +393,7 @@ footer a{color:var(--accent-ink, var(--accent));text-decoration:none;}
       <div class="cred-title">PhD · Project Assistant Professor · Tokyo</div>
       <div class="cred-badges">
         <div class="cred-badge"><div class="cred-badge-dot keio"></div>Keio University KMD — Current position</div>
+        <div class="cred-badge"><div class="cred-badge-dot" style="background:#4aaa60;"></div>The University of Tokyo, GV Lab — from 2027</div>
         <div class="cred-badge"><div class="cred-badge-dot honda"></div>Honda Research Institute Japan — 2025</div>
         <div class="cred-badge"><div class="cred-badge-dot waseda"></div>Waseda University Iwata Lab — 2023–25</div>
         <div class="cred-badge"><div class="cred-badge-dot lirmm"></div>LIRMM-CNRS / Univ. Montpellier — PhD</div>
@@ -433,404 +420,71 @@ footer a{color:var(--accent-ink, var(--accent));text-decoration:none;}
   </div>
 </section>
 
-<!-- ═══ WHAT I OFFER ════════════════════════════════════════════
-     Three tiers: fast advice → embedded project → long advisory.
-     Companies need to know what they're buying before they reach out.
-     ═══════════════════════════════════════════════════════════ -->
-<section id="services">
-  <span class="section-label">What I offer</span>
-  <h2 class="section-title">Three ways to work together</h2>
-
-  <div class="services-grid">
-
-    <!-- Tier 1: Technical advisory -->
-    <div class="service-card" style="--service-color:#0099aa;">
-      <div class="service-icon">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="#0099aa" stroke-width="1.2"/><line x1="10" y1="5" x2="10" y2="10" stroke="#0099aa" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="13" r="1" fill="#0099aa"/></svg>
-      </div>
-      <span class="service-tag">Technical Advisory</span>
-      <div class="service-name">Expert Review &amp; Direction</div>
-      <p class="service-desc">Fast, targeted input on architecture decisions, system design, or technology strategy — before you commit to a direction.</p>
-      <ul class="service-includes">
-        <li>Teleoperation and control architecture review</li>
-        <li>Haptic interface selection and integration</li>
-        <li>Impedance / admittance control strategy</li>
-        <li>Competitive landscape and research briefing</li>
-        <li>Written technical report or live session</li>
-      </ul>
-      <div class="service-duration">
-        <span>Engagement</span>
-        <strong>1 day – 2 weeks</strong>
-      </div>
-    </div>
-
-    <!-- Tier 2: Embedded project -->
-    <div class="service-card" style="--service-color:#c97800;">
-      <div class="service-icon">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="1.5" stroke="#c97800" stroke-width="1.2"/><line x1="6" y1="10" x2="14" y2="10" stroke="#c97800" stroke-width="1.2"/><line x1="10" y1="6" x2="10" y2="14" stroke="#c97800" stroke-width="1.2"/></svg>
-      </div>
-      <span class="service-tag" style="color:#c97800;">Embedded Research</span>
-      <div class="service-name">Project Collaboration</div>
-      <p class="service-desc">Hands-on contribution to a specific project. I work with your team — remotely or on-site in Tokyo — to prototype, test, and validate systems where humans and robots interact physically.</p>
-      <ul class="service-includes">
-        <li>Teleoperation system design and prototyping</li>
-        <li>Human impedance estimation and learning from demo</li>
-        <li>Real-time control implementation (ROS2, Python, C++)</li>
-        <li>User studies and human-subject experiments</li>
-        <li>Technical documentation and IP-ready deliverables</li>
-      </ul>
-      <div class="service-duration">
-        <span>Engagement</span>
-        <strong>1 – 6 months</strong>
-      </div>
-    </div>
-
-    <!-- Tier 3: Ongoing advisory -->
-    <div class="service-card" style="--service-color:#4aaa60;">
-      <div class="service-icon">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C5.6 2 2 5.6 2 10s3.6 8 8 8 8-3.6 8-8" stroke="#4aaa60" stroke-width="1.2"/><path d="M14 2l4 4-4 4" stroke="#4aaa60" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
-      <span class="service-tag" style="color:#4aaa60;">Ongoing Advisory</span>
-      <div class="service-name">Scientific Advisor</div>
-      <p class="service-desc">Regular engagement as an external scientific advisor — monthly or quarterly reviews, academic collaboration, and publication-quality guidance.</p>
-      <ul class="service-includes">
-        <li>Monthly technical review calls</li>
-        <li>Access to current research network (Keio / Waseda / UTokyo)</li>
-        <li>Co-authorship opportunities where applicable</li>
-        <li>Grant and proposal writing support</li>
-        <li>Japan robotics ecosystem connections</li>
-      </ul>
-      <div class="service-duration">
-        <span>Engagement</span>
-        <strong>6 months – ongoing</strong>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══ EXPERTISE AREAS ══════════════════════════════════════════ -->
+<!-- ═══ EXPERTISE ══════════════════════════════════════════════ -->
 <section id="expertise">
-  <span class="section-label">Technical depth</span>
-  <h2 class="section-title">Where I can help the most</h2>
-
-  <div class="expertise-grid">
-
-    <div class="expertise-item">
-      <div class="expertise-icon">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="var(--accent)" stroke-width="1.2"/><circle cx="11" cy="11" r="4" stroke="var(--accent)" stroke-width="1"/><line x1="11" y1="2" x2="11" y2="7" stroke="var(--accent)" stroke-width="1"/><line x1="11" y1="15" x2="11" y2="20" stroke="var(--accent)" stroke-width="1"/></svg>
-      </div>
-      <div>
-        <div class="expertise-name">Teleoperation Systems</div>
-        <div class="expertise-desc">Full-system design for bilateral and unilateral teleoperation — from control architecture to haptic device integration to latency management. Experience with 7-DoF arms, bimanual platforms, and quadruped/humanoid robots.</div>
-        <div class="expertise-tags">
-          <span class="expertise-tag">Bilateral Control</span>
-          <span class="expertise-tag">7-DoF Arm</span>
-          <span class="expertise-tag">Bimanual</span>
-          <span class="expertise-tag">ROS2</span>
-          <span class="expertise-tag">Humanoid</span>
-          <span class="expertise-tag">Quadruped</span>
-          <span class="expertise-tag">MuJoCo</span>
-          <span class="expertise-tag">Isaac Sim</span>
-          <span class="expertise-tag">Digital Twins</span>
-          <span class="expertise-tag">Robot Control</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="expertise-item">
-      <div class="expertise-icon">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 14 Q7 8 11 11 Q15 14 18 8" stroke="var(--accent)" stroke-width="1.2" fill="none"/><rect x="8" y="2" width="6" height="8" rx="1" stroke="var(--accent)" stroke-width="1"/><line x1="11" y1="10" x2="11" y2="13" stroke="var(--accent)" stroke-width="1"/></svg>
-      </div>
-      <div>
-        <div class="expertise-name">Haptic Feedback &amp; Control</div>
-        <div class="expertise-desc">Impedance and admittance control strategies for compliant physical interaction. Online human arm impedance estimation without EMG. Force rendering, contact stability, and haptic device evaluation.</div>
-        <div class="expertise-tags">
-          <span class="expertise-tag">Impedance Control</span>
-          <span class="expertise-tag">Admittance Control</span>
-          <span class="expertise-tag">Force Rendering</span>
-          <span class="expertise-tag">Haptic Devices</span>
-          <span class="expertise-tag">Compliant Manipulation</span>
-          <span class="expertise-tag">Contact Stability</span>
-          <span class="expertise-tag">Force Feedback</span>
-          <span class="expertise-tag">Physical HRI</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="expertise-item">
-      <div class="expertise-icon">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 18 C6 12 10 15 11 10 C12 5 16 8 18 4" stroke="var(--accent)" stroke-width="1.2" fill="none"/><circle cx="4" cy="18" r="2" fill="var(--accent)" opacity="0.6"/><circle cx="18" cy="4" r="2" fill="var(--accent)" opacity="0.6"/></svg>
-      </div>
-      <div>
-        <div class="expertise-name">Skill Transfer &amp; Learning from Demo</div>
-        <div class="expertise-desc">Capturing expert human behaviour — trajectory and impedance together — and deploying it on robot arms. LSTM-based approaches for real-time prediction. Applications in physical assistance, medical, and industrial tasks.</div>
-        <div class="expertise-tags">
-          <span class="expertise-tag">Learning from Demo</span>
-          <span class="expertise-tag">Imitation Learning</span>
-          <span class="expertise-tag">LSTM</span>
-          <span class="expertise-tag">Embodied AI</span>
-          <span class="expertise-tag">Sim-to-Real</span>
-          <span class="expertise-tag">Physical Assistance</span>
-          <span class="expertise-tag">Motor Skill Transfer</span>
-          <span class="expertise-tag">CNN</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="expertise-item">
-      <div class="expertise-icon">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="2" y="6" width="18" height="12" rx="1.5" stroke="var(--accent)" stroke-width="1.2"/><circle cx="8" cy="12" r="2.5" stroke="var(--accent)" stroke-width="1"/><path d="M13 10h4M13 14h3" stroke="var(--accent)" stroke-width="1" stroke-linecap="round"/></svg>
-      </div>
-      <div>
-        <div class="expertise-name">Computer Vision &amp; AI Perception</div>
-        <div class="expertise-desc">Real-time perception for robotics: object detection, tracking, pose estimation. YOLO-based pipelines, OpenCV, and custom CNN architectures. Experience deploying live at large-scale events (Deaflympics 2025).</div>
-        <div class="expertise-tags">
-          <span class="expertise-tag">Vision AI</span>
-          <span class="expertise-tag">YOLO</span>
-          <span class="expertise-tag">OpenCV</span>
-          <span class="expertise-tag">TensorFlow</span>
-          <span class="expertise-tag">Real-time Inference</span>
-          <span class="expertise-tag">Object Detection</span>
-          <span class="expertise-tag">Pose Estimation</span>
-          <span class="expertise-tag">Edge Deployment</span>
-          <span class="expertise-tag">Docker</span>
-          <span class="expertise-tag">Python · C++</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="expertise-item">
-      <div class="expertise-icon">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M5 18 C5 12 9 8 11 8 C13 8 17 12 17 18" stroke="var(--accent)" stroke-width="1.2" fill="none"/><circle cx="11" cy="6" r="3" stroke="var(--accent)" stroke-width="1.2"/><path d="M17 12 C19 11 21 13 19 16" stroke="var(--accent)" stroke-width="1" fill="none"/></svg>
-      </div>
-      <div>
-        <div class="expertise-name">Wearable &amp; Supernumerary Robotics</div>
-        <div class="expertise-desc">Design and control of body-worn robotic systems — extra limbs, shoulder-mounted manipulators, wearable force amplifiers. Intuitive control without dedicated hand controllers. JST ERATO Jizai Body project experience.</div>
-        <div class="expertise-tags">
-          <span class="expertise-tag">Supernumerary Limbs</span>
-          <span class="expertise-tag">Wearable HRI</span>
-          <span class="expertise-tag">Shared Control</span>
-          <span class="expertise-tag">Embodied AI</span>
-          <span class="expertise-tag">Body Schema</span>
-          <span class="expertise-tag">Embodiment</span>
-          <span class="expertise-tag">JST ERATO</span>
-          <span class="expertise-tag">Pneumatics</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="expertise-item">
-      <div class="expertise-icon">
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 12 Q7 4 11 10 Q15 16 19 8" stroke="var(--accent)" stroke-width="1.2" fill="none"/><rect x="8" y="2" width="6" height="9" rx="1.5" stroke="var(--accent)" stroke-width="1.2"/></svg>
-      </div>
-      <div>
-        <div class="expertise-name">Medical Robotics</div>
-        <div class="expertise-desc">Teleoperation for clinical environments — echocardiography probe manipulation, compliant contact with the human body, learning from clinical expert demonstration. Understanding of medical device constraints and patient-safety requirements.</div>
-        <div class="expertise-tags">
-          <span class="expertise-tag">Medical Robotics</span>
-          <span class="expertise-tag">Echocardiography</span>
-          <span class="expertise-tag">Medical Teleoperation</span>
-          <span class="expertise-tag">Compliant Contact</span>
-          <span class="expertise-tag">Clinical Safety</span>
-          <span class="expertise-tag">Surgical Robotics</span>
-          <span class="expertise-tag">Patient Interaction</span>
-          <span class="expertise-tag">Force-Sensitive</span>
-        </div>
-      </div>
-    </div>
-
+  <span class="section-label">Expertise</span>
+  <h2 class="section-title">Where I can help</h2>
+  <div class="exp-compact">
+    <div><div class="expertise-name">Teleoperation systems</div><p class="expertise-desc">Control architecture, haptic device integration, and latency for bilateral and unilateral teleoperation of arms, bimanual platforms, quadrupeds, and humanoids.</p></div>
+    <div><div class="expertise-name">Haptic feedback &amp; compliant control</div><p class="expertise-desc">Impedance and admittance control, force rendering and contact stability, and online estimation of human arm impedance.</p></div>
+    <div><div class="expertise-name">Skill transfer &amp; learning from demonstration</div><p class="expertise-desc">Capturing expert motion and compliance together and deploying it on robots, for assistance, medical, and industrial tasks.</p></div>
+    <div><div class="expertise-name">Wearable &amp; supernumerary robotics</div><p class="expertise-desc">Body-worn robot arms and their intuitive control, from the JST ERATO Jizai Body project onward.</p></div>
+    <div><div class="expertise-name">Medical robotics</div><p class="expertise-desc">Teleoperated probe manipulation with safe, compliant contact on the human body, learned from clinician demonstrations.</p></div>
+    <div><div class="expertise-name">Perception for robotics</div><p class="expertise-desc">Real-time detection, tracking, and pose estimation, including a vision system deployed live at the Tokyo 2025 Deaflympics.</p></div>
   </div>
+</section>
 
-  <!-- Full keyword cloud -->
-  <div style="margin-top:32px;padding:24px;border:1px solid var(--border);background:var(--surface);">
-    <div style="font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;">Full keyword index</div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;">
-      <span class="expertise-tag">Teleoperation</span>
-      <span class="expertise-tag">Bilateral Control</span>
-      <span class="expertise-tag">Unilateral Control</span>
-      <span class="expertise-tag">Impedance Control</span>
-      <span class="expertise-tag">Admittance Control</span>
-      <span class="expertise-tag">Force Feedback</span>
-      <span class="expertise-tag">Haptic Rendering</span>
-      <span class="expertise-tag">Contact Stability</span>
-      <span class="expertise-tag">Robot Control</span>
-      <span class="expertise-tag">Real-time Control</span>
-      <span class="expertise-tag">Humanoid Robots</span>
-      <span class="expertise-tag">Quadruped Robots</span>
-      <span class="expertise-tag">7-DoF Arm</span>
-      <span class="expertise-tag">Bimanual Systems</span>
-      <span class="expertise-tag">Avatar Robots</span>
-      <span class="expertise-tag">Wearable Robots</span>
-      <span class="expertise-tag">Supernumerary Limbs</span>
-      <span class="expertise-tag">Soft Robotics</span>
-      <span class="expertise-tag">Embodied AI</span>
-      <span class="expertise-tag">Learning from Demonstration</span>
-      <span class="expertise-tag">Imitation Learning</span>
-      <span class="expertise-tag">Skill Transfer</span>
-      <span class="expertise-tag">Sim-to-Real</span>
-      <span class="expertise-tag">Digital Twins</span>
-      <span class="expertise-tag">LSTM</span>
-      <span class="expertise-tag">CNN</span>
-      <span class="expertise-tag">Deep Learning</span>
-      <span class="expertise-tag">TensorFlow</span>
-      <span class="expertise-tag">Vision AI</span>
-      <span class="expertise-tag">Computer Vision</span>
-      <span class="expertise-tag">YOLO</span>
-      <span class="expertise-tag">Object Detection</span>
-      <span class="expertise-tag">Pose Estimation</span>
-      <span class="expertise-tag">Real-time Inference</span>
-      <span class="expertise-tag">OpenCV</span>
-      <span class="expertise-tag">MuJoCo</span>
-      <span class="expertise-tag">Isaac Sim</span>
-      <span class="expertise-tag">ROS2</span>
-      <span class="expertise-tag">ROS</span>
-      <span class="expertise-tag">Python</span>
-      <span class="expertise-tag">C++</span>
-      <span class="expertise-tag">Docker</span>
-      <span class="expertise-tag">Linux</span>
-      <span class="expertise-tag">Unity · HTC Vive</span>
-      <span class="expertise-tag">Human-Robot Interaction</span>
-      <span class="expertise-tag">Physical HRI</span>
-      <span class="expertise-tag">Embodiment</span>
-      <span class="expertise-tag">Body Schema</span>
-      <span class="expertise-tag">Shared Control</span>
-      <span class="expertise-tag">Cybernetic Avatar</span>
-      <span class="expertise-tag">JST Moonshot</span>
-      <span class="expertise-tag">Medical Robotics</span>
-      <span class="expertise-tag">Surgical Robotics</span>
-      <span class="expertise-tag">Echocardiography</span>
-      <span class="expertise-tag">Force-Sensitive Manipulation</span>
-      <span class="expertise-tag">PCB Design</span>
-      <span class="expertise-tag">Embedded Systems</span>
-      <span class="expertise-tag">IoT</span>
-      <span class="expertise-tag">Pneumatics</span>
-      <span class="expertise-tag">Sensor Integration</span>
-      <span class="expertise-tag">3D Printing</span>
-      <span class="expertise-tag">ARM Assembly</span>
+<!-- ═══ HOW WE CAN WORK ══════════════════════════════════════════ -->
+<section id="services">
+  <span class="section-label">Engagement formats</span>
+  <h2 class="section-title">How we can work together</h2>
+  <div class="services-grid">
+    <div class="service-card" style="--service-color:#0099aa;">
+      <span class="service-tag">Technical advisory</span>
+      <div class="service-name">Expert review</div>
+      <p class="service-desc">Targeted input on architecture, control strategy, or technology choices before you commit, as a written report or live session.</p>
+      <div class="service-duration"><span>Typical</span><strong>1 day – 2 weeks</strong></div>
+    </div>
+    <div class="service-card" style="--service-color:#c97800;">
+      <span class="service-tag" style="color:#c97800;">Project work</span>
+      <div class="service-name">Embedded collaboration</div>
+      <p class="service-desc">Hands-on prototyping, control implementation, and user studies with your team, remotely or on-site in Tokyo.</p>
+      <div class="service-duration"><span>Typical</span><strong>1 – 6 months</strong></div>
+    </div>
+    <div class="service-card" style="--service-color:#4aaa60;">
+      <span class="service-tag" style="color:#4aaa60;">Ongoing</span>
+      <div class="service-name">Scientific advisor</div>
+      <p class="service-desc">Regular technical reviews and R&amp;D direction, with support on proposals and connections in Japan's research community.</p>
+      <div class="service-duration"><span>Typical</span><strong>6 months +</strong></div>
     </div>
   </div>
 </section>
 
-<!-- ═══ TRACK RECORD / PROOF ════════════════════════════════════ -->
+<!-- ═══ SELECTED BACKGROUND ═══════════════════════════════════════ -->
 <section id="track-record">
-  <span class="section-label">Track record</span>
-  <h2 class="section-title">What this looks like in practice</h2>
-
+  <span class="section-label">Background</span>
+  <h2 class="section-title">Selected experience</h2>
   <div class="proof-grid">
-
     <div class="proof-card">
       <div class="proof-org">Honda Research Institute Japan</div>
-      <div class="proof-what">Bimanual avatar teleoperation with force-feedback</div>
-      <div class="proof-outcome">Designed and implemented bilateral control architecture for a next-generation avatar robot platform. Permanent researcher position, Frontier Robotics team.</div>
+      <div class="proof-what">Bimanual avatar teleoperation with force feedback</div>
+      <div class="proof-outcome">Bilateral control and shared autonomy for an avatar robot platform, Frontier Robotics.</div>
       <span class="proof-tag">Industry · 2025</span>
     </div>
-
     <div class="proof-card">
       <div class="proof-org">Waseda University · Iwata Lab</div>
-      <div class="proof-what">Miruoto — deployed live at 2025 Deaflympics finals</div>
-      <div class="proof-outcome">Led a student team from concept to live deployment at the Championship Finals of the Tokyo Deaflympics 2025. Real-time AI system serving thousands of spectators. Published at ACM SIGGRAPH 2024.</div>
-      <span class="proof-tag">Research + Deployment · 2022–25</span>
+      <div class="proof-what">Miruoto, live at the Tokyo 2025 Deaflympics</div>
+      <div class="proof-outcome">Real-time AI system taken from concept to live deployment; published at ACM SIGGRAPH 2024.</div>
+      <span class="proof-tag">Research + deployment</span>
     </div>
-
     <div class="proof-card">
       <div class="proof-org">LIRMM-CNRS / Univ. Montpellier</div>
-      <div class="proof-what">7-DoF teleoperation with real-time impedance estimation</div>
-      <div class="proof-outcome">PhD research on estimating human arm impedance without EMG, then mirroring it on a robot during physical assistance tasks. Published at IEEE IROS 2021.</div>
-      <span class="proof-tag">Research · IEEE IROS 2021</span>
-    </div>
-
-    <div class="proof-card">
-      <div class="proof-org">UTokyo Inami Lab / LIRMM · JST ERATO</div>
-      <div class="proof-what">Co-Limbs — wearable supernumerary robot arms</div>
-      <div class="proof-outcome">Developed admittance control for shoulder-controlled wearable robotic arms. Demonstrated live at ACM SIGGRAPH Asia 2019. No dedicated hand controller required.</div>
-      <span class="proof-tag">Research · SIGGRAPH Asia 2019</span>
-    </div>
-
-    <div class="proof-card">
-      <div class="proof-org">Waseda University · Iwata Lab</div>
-      <div class="proof-what">Echocardiography teleoperation robot</div>
-      <div class="proof-outcome">Haptic teleoperation system for cardiac ultrasound probe manipulation. Learning from demonstration to capture expert sonographer skill. Ongoing — manuscript in preparation.</div>
-      <span class="proof-tag">Medical Robotics · 2023–25</span>
-    </div>
-
-    <div class="proof-card">
-      <div class="proof-org">Keio University KMD · JST Moonshot</div>
-      <div class="proof-what">Avatar robotics research — quadruped and humanoid</div>
-      <div class="proof-outcome">Currently leading robotics and vision augmentation research at Keio's Embodied Media Lab under Prof. Minamizawa, contributing to Japan's national Moonshot Avatar program.</div>
-      <span class="proof-tag">Current · 2026–present</span>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══ FOR WHOM ══════════════════════════════════════════════════ -->
-<section id="for-whom">
-  <span class="section-label">Is this for you?</span>
-  <h2 class="section-title">The companies I work best with</h2>
-
-  <div class="forwhom-grid">
-
-    <div class="forwhom-item">
-      <div class="forwhom-num">01</div>
-      <div>
-        <div class="forwhom-title">Japanese robotics companies entering global markets</div>
-        <div class="forwhom-desc">Publications, demonstrations, and academic partnerships that open doors at IROS, ICRA, and SIGGRAPH.</div>
-      </div>
-    </div>
-
-    <div class="forwhom-item">
-      <div class="forwhom-num">02</div>
-      <div>
-        <div class="forwhom-title">European or US companies entering Japan</div>
-        <div class="forwhom-desc">Fluent Japanese (JLPT N1), embedded in Tokyo's research ecosystem, with existing networks at Keio, Waseda, and UTokyo.</div>
-      </div>
-    </div>
-
-    <div class="forwhom-item">
-      <div class="forwhom-num">03</div>
-      <div>
-        <div class="forwhom-title">Medical device and surgical robotics companies</div>
-        <div class="forwhom-desc">Experience with physically safe, compliant control and learning expert technique from clinical demonstration.</div>
-      </div>
-    </div>
-
-    <div class="forwhom-item">
-      <div class="forwhom-num">04</div>
-      <div>
-        <div class="forwhom-title">Avatar, telepresence, and remote work startups</div>
-        <div class="forwhom-desc">Shipped a bimanual avatar system at Honda — direct experience with what haptic fidelity actually requires.</div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══ JAPAN BRIDGE ══════════════════════════════════════════════ -->
-<section id="japan">
-  <div class="japan-block">
-    <div>
-      <span class="section-label">The Japan advantage</span>
-      <h2 class="japan-title">A technical bridge into <em>Japan's robotics ecosystem</em></h2>
-      <p class="japan-desc">
-        Japan's robotics research ecosystem is hard to access from outside. I'm embedded in it — current position at Keio KMD (Takeshiba, Tokyo), prior positions at Waseda and Honda Research Institute, active collaboration with UTokyo's Inami Lab — and fluent in Japanese (JLPT N1) after six years working in Japanese institutions.
-      </p>
-    </div>
-    <div class="japan-facts">
-      <div class="japan-fact">
-        <div class="japan-fact-text"><strong>Based in Tokyo</strong>On-site for meetings, lab visits, and demos across the Kanto region.</div>
-      </div>
-      <div class="japan-fact">
-        <div class="japan-fact-text"><strong>Japanese JLPT N1</strong>No interpreter needed for research meetings, negotiations, or lab collaborations.</div>
-      </div>
-      <div class="japan-fact">
-        <div class="japan-fact-text"><strong>Academic network</strong>Current or recent connections at Keio KMD, Waseda Iwata Lab, Honda Research Institute, UTokyo Inami Lab, and LIRMM-CNRS.</div>
-      </div>
-      <div class="japan-fact">
-        <div class="japan-fact-text"><strong>JST Moonshot program</strong>Part of Japan's national avatar robotics research program.</div>
-      </div>
+      <div class="proof-what">Teleoperation with human impedance estimation</div>
+      <div class="proof-outcome">Estimating operator arm impedance and transferring it to a robot during physical assistance; IEEE IROS 2021.</div>
+      <span class="proof-tag">PhD research</span>
     </div>
   </div>
+  <p class="expertise-desc" style="margin-top:4px;">Publications and project pages: <a href="index.html#publications" class="link-plain" style="color:var(--accent-ink, var(--accent));">research site →</a></p>
 </section>
 
 <!-- ═══ CONTACT ═══════════════════════════════════════════════════
