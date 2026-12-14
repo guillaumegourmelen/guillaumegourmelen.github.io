@@ -47,7 +47,7 @@
 <link rel="preload" as="image" href="assets/img/main/gourmelen.jpg" fetchpriority="high"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&display=swap&subset=latin" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap&subset=latin" rel="stylesheet"/>
 <link rel="stylesheet" href="assets/css/nav.css"/>
 <style>
 /* ═══ VARIABLES ════════════════════════════════════════════════ */
@@ -158,6 +158,11 @@ footer a{color:var(--accent-ink, var(--accent));text-decoration:none;}
   .facts-grid{grid-template-columns:1fr;gap:28px;}
   .tl-item{grid-template-columns:1fr;gap:4px;}
 }
+
+:root{--font-text:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;}
+.about-role,.about-text,.tl-desc{font-family:var(--font-text);letter-spacing:0;}
+.about-role,.about-text{font-size:15px;line-height:1.75;}
+.tl-desc{font-size:14px;line-height:1.7;}
 </style>
 </head>
 <body>
@@ -218,7 +223,7 @@ footer a{color:var(--accent-ink, var(--accent));text-decoration:none;}
         <div>
           <div class="tl-org">The University of Tokyo · Graduate School of Engineering · Tokyo</div>
           <div class="tl-role">Project Researcher</div>
-          <div class="tl-desc"><a href="https://www.gvlab.jp/" target="_blank">GV Lab</a> (Prof. Gentiane Venture), <a href="https://www.mech.t.u-tokyo.ac.jp/" target="_blank">Department of Mechanical Engineering</a> — human–robot interaction and robot control.</div>
+          <div class="tl-desc"><a href="https://www.gvlab.jp/" target="_blank">GV Lab</a> (Prof. Gentiane Venture), <a href="https://www.mech.t.u-tokyo.ac.jp/" target="_blank">Department of Mechanical Engineering</a> — human–robot interaction and robot control, on the ANR-JST CREST project FoundaIA (Foundations of Physical AI). <a href="https://anr.fr/fileadmin/aap/2026/selection/aap-anr-jst-crest-2026-selection-Symbiotic-AI.pdf" target="_blank">ANR selection ↗</a></div>
         </div>
       </div>
 

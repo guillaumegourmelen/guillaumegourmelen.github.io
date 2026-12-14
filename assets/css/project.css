@@ -311,3 +311,8 @@ footer a{color:var(--accent-ink, var(--accent));text-decoration:none;}
   }
   .sidebar-link.current{border-left-color:transparent;border-bottom-color:var(--accent);}
 }
+
+/* ═══ READABILITY: proportional face for running text (mono stays for labels) ═══ */
+:root{--font-text:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;}
+.prose{font-family:var(--font-text);letter-spacing:0;font-size:15px;line-height:1.75;}
+.prose strong{font-weight:600;}

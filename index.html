@@ -67,7 +67,7 @@
 <!-- 1. Subsetted Google Fonts — only characters actually used, ~80% smaller download -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&display=swap&subset=latin" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap&subset=latin" rel="stylesheet"/>
 <link rel="stylesheet" href="assets/css/nav.css"/>
 <style>
 :root{
@@ -632,6 +632,18 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
   .video-card-ph-label,.video-card-meta,.video-card-tag,.pub-award,
   .news-tag,.news-toggle-btn,.skill-tag span{font-size:11px;}
 }
+
+/* ═══ READABILITY: proportional face for running text (mono stays for labels) ═══ */
+:root{--font-text:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;}
+.hero-subtitle,.showcase-intro,.about-text,.exp-desc,.review-intro,.teaching-intro,.video-lab-intro,.news-headline,.pub-authors,.contact-blurb-sub,.section-lead{font-family:var(--font-text);letter-spacing:0;}
+.hero-subtitle{font-size:clamp(15px,1.6vw,17px);line-height:1.75;max-width:600px;}
+.showcase-intro,.about-text,.review-intro,.teaching-intro,.video-lab-intro,.section-lead{font-size:15px;line-height:1.75;}
+.exp-desc{font-size:14px;line-height:1.7;max-width:600px;}
+.news-headline{font-size:14px;line-height:1.55;}
+.pub-authors{font-size:13px;}
+.about-text strong,.exp-desc strong{font-weight:600;}
+.tile-overlay{background:linear-gradient(to top,rgba(6,13,21,0.9) 0%,rgba(6,13,21,0.55) 45%,transparent 80%);}
+.tile-label{font-size:11.5px;}
 </style>
 </head>
 <body>
@@ -655,7 +667,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
     <div class="hero-tag fade-in">PhD · Project Assistant Professor · Tokyo, Japan</div>
     <div class="hero-identity fade-in">I build robots that understand, replicate, and extend <em>human physical skill.</em></div>
     <h1 class="fade-in">Guillaume<br/><em>Gourmelen</em></h1>
-    <p class="hero-subtitle fade-in">I build systems at the intersection of teleoperation, haptics, and human motor control — robots that transfer human skill, replicate physical compliance, and extend the body's reach. Currently leading robotics and vision research at Keio University KMD and contributing to Japan's JST Moonshot Avatar program; joining GV Lab at The University of Tokyo's Department of Mechanical Engineering in 2027.</p>
+    <p class="hero-subtitle fade-in">Working at the intersection of teleoperation, haptics, and human motor control: robots that transfer human skill, replicate physical compliance, and extend the body's reach. Currently leading robotics and vision research at Keio University KMD and contributing to Japan's JST Moonshot Avatar program; joining GV Lab at The University of Tokyo's Department of Mechanical Engineering in 2027.</p>
     <div class="hero-meta fade-in">
       <div class="hero-meta-item">
         <span class="hero-meta-label">Position</span>
@@ -718,7 +730,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
      ════════════════════════════════════════════════════════ -->
 <section id="research" class="showcase-section" style="border-top:1px solid var(--border);padding-top:72px;">
   <div class="section-header">
-    <span class="section-num">00</span>
+    <span class="section-num">01</span>
     <h2 class="section-title">Research at a Glance</h2>
   </div>
   <p class="showcase-intro">Ten projects across teleoperation, haptics, human motor learning, medical robotics, soft robotics, extended reality, and embodied systems — plus a running log of work in progress. Click any tile to open the full project page.</p>
@@ -900,10 +912,10 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ ABOUT ═══════════════════════════════════════════════════ -->
 <section id="about">
-  <div class="section-header"><span class="section-num">01</span><h2 class="section-title">About</h2></div>
+  <div class="section-header"><span class="section-num">02</span><h2 class="section-title">About</h2></div>
   <div class="about-grid">
     <div class="about-text">
-      <p>I am a French robotics researcher based in Tokyo. I currently serve as <strong>Project Assistant Professor</strong> at the Embodied Media Project, Keio University Graduate School of Media Design (KMD), where I lead the Robotics and Vision Augmentation team under Prof. Kouta Minamizawa. I am also a <strong>Guest Researcher</strong> at <strong>Waseda University's Iwata Laboratory</strong>. In 2027 I will join <strong>The University of Tokyo</strong> as <strong>Project Researcher</strong> at <a href="https://www.gvlab.jp/" target="_blank" class="link-accent-plain">GV Lab</a>, <a href="https://www.mech.t.u-tokyo.ac.jp/" target="_blank" class="link-accent-plain">Department of Mechanical Engineering</a>, Graduate School of Engineering.</p>
+      <p>I am a French robotics researcher based in Tokyo. I currently serve as <strong>Project Assistant Professor</strong> at the Embodied Media Project, Keio University Graduate School of Media Design (KMD), where I lead the Robotics and Vision Augmentation team under Prof. Kouta Minamizawa. I am also a <strong>Guest Researcher</strong> at <strong>Waseda University's Iwata Laboratory</strong>. In 2027 I will join <strong>The University of Tokyo</strong> as <strong>Project Researcher</strong> at <a href="https://www.gvlab.jp/" target="_blank" class="link-accent-plain">GV Lab</a>, <a href="https://www.mech.t.u-tokyo.ac.jp/" target="_blank" class="link-accent-plain">Department of Mechanical Engineering</a>, Graduate School of Engineering, to work on the ANR-JST CREST project <strong>FoundaIA</strong> on the foundations of physical AI.</p>
       <p>My research addresses <strong>physical human–robot interaction</strong>: developing systems that enable robots to understand and replicate human motor intent — not just trajectories, but dynamic compliance, force profiles, and embodied skill. Three threads define my work: <strong>impedance-aware teleoperation</strong>, <strong>wearable supernumerary robotics</strong>, and <strong>AI-driven accessibility</strong>. This work is supported by a <strong>JSPS KAKENHI</strong> grant (Principal Investigator) and a <strong>Google DeepMind</strong> AI for Science collaboration. <a href="#grants" class="link-accent-plain">Grants &amp; collaborations ↓</a></p>
       <p>I hold a <strong>PhD from the University of Montpellier / LIRMM-CNRS</strong> (2022), funded by the JST ERATO Jizai Body project. Before Keio, I was a permanent researcher at <strong>Honda Research Institute Japan</strong> (Avatar Project, 2025) and Research Associate at <strong>Waseda University Iwata Lab</strong> (2023–2025). <a href="about.html" class="link-accent-plain">Full bio, awards &amp; languages ↗</a></p>
     </div>
@@ -955,8 +967,8 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ NEWS ════════════════════════════════════════════════════ -->
 <section id="news" class="news-section">
-  <div class="section-header"><span class="section-num">01.5</span><h2 class="section-title">Updates</h2></div>
-  <p style="font-size:13px;color:var(--mid);line-height:1.9;max-width:600px;margin-bottom:20px;">Recent news, talks, publications, and deployments.</p>
+  <div class="section-header"><span class="section-num">03</span><h2 class="section-title">Updates</h2></div>
+  <p class="section-lead" style="color:var(--mid);max-width:600px;margin-bottom:20px;">Recent news, talks, publications, and deployments.</p>
   <!-- Content loaded from assets/data/main/news.json — edit that file to add,
        remove, or change entries. No HTML editing needed. -->
   <div class="news-list" data-source="news.json"></div>
@@ -970,7 +982,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
      counts drift out of sync.
      ══════════════════════════════════════════════════════════ -->
 <section id="publications">
-  <div class="section-header"><span class="section-num">02</span><h2 class="section-title">Publications</h2></div>
+  <div class="section-header"><span class="section-num">04</span><h2 class="section-title">Publications</h2></div>
   <div class="filter-row" id="pub-filter-row">
     <button class="pub-filter-pill active" data-pub-filter="all" onclick="filterPubs(this)" aria-pressed="true">All <span class="pub-filter-count"></span></button>
     <button class="pub-filter-pill" data-pub-filter="journal" onclick="filterPubs(this)" aria-pressed="false">Journal <span class="pub-filter-count"></span></button>
@@ -1165,7 +1177,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ EXPERIENCE ══════════════════════════════════════════════ -->
 <section id="experience">
-  <div class="section-header"><span class="section-num">03</span><h2 class="section-title">Experience</h2></div>
+  <div class="section-header"><span class="section-num">05</span><h2 class="section-title">Experience</h2></div>
   <div class="exp-list">
 
     <div class="exp-item" id="exp-utokyo">
@@ -1179,7 +1191,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
       <div>
         <div class="exp-org">The University of Tokyo · Graduate School of Engineering · Department of Mechanical Engineering · GV Lab · Tokyo (Hongo)</div>
         <div class="exp-role">Project Researcher (特任研究員)</div>
-        <div class="exp-desc">Human–robot interaction and robot control at <a href="https://www.gvlab.jp/" target="_blank" class="link-accent">GV Lab ↗</a> (Prof. Gentiane Venture), <a href="https://www.mech.t.u-tokyo.ac.jp/" target="_blank" class="link-accent">Department of Mechanical Engineering ↗</a>.</div>
+        <div class="exp-desc">Human–robot interaction and robot control at <a href="https://www.gvlab.jp/" target="_blank" class="link-accent">GV Lab ↗</a> (Prof. Gentiane Venture), <a href="https://www.mech.t.u-tokyo.ac.jp/" target="_blank" class="link-accent">Department of Mechanical Engineering ↗</a>, working on the ANR-JST CREST project <strong>FoundaIA</strong> — <em>Foundations of Physical AI: ethical-by-design floating ontologies as a framework for symbiotic coexistence</em> (French–Japanese consortium coordinated by Gentiane Venture and Vanessa Nurock; selected in the 2026 "Symbiotic AI" call). <a href="https://anr.fr/fileadmin/aap/2026/selection/aap-anr-jst-crest-2026-selection-Symbiotic-AI.pdf" target="_blank" class="link-accent">ANR selection ↗</a></div>
       </div>
     </div>
 
@@ -1321,7 +1333,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ GRANTS & COLLABORATIONS ═══════════════════════════════════ -->
 <section id="grants" style="padding:44px 0;border-top:1px solid var(--border);">
-  <div class="section-header"><span class="section-num">03.5</span><h2 class="section-title">Grants &amp; Collaborations</h2></div>
+  <div class="section-header"><span class="section-num">06</span><h2 class="section-title">Grants &amp; Collaborations</h2></div>
   <div class="exp-list">
     <div class="exp-item">
       <div><div class="exp-period">2026<span class="dur">PI</span></div></div>
@@ -1344,14 +1356,14 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ CV ═══════════════════════════════════════════════════════ -->
 <section id="cv" style="padding:44px 0;border-top:1px solid var(--border);">
-  <div class="section-header"><span class="section-num">03.6</span><h2 class="section-title">Curriculum Vitae</h2></div>
-  <p style="font-size:13px;color:var(--mid);line-height:1.9;max-width:600px;">One-page CV: education, positions, grants, and selected publications. <a href="assets/pdf/Gourmelen_CV.pdf" target="_blank" class="link-accent">Download CV (PDF) ↗</a></p>
+  <div class="section-header"><span class="section-num">07</span><h2 class="section-title">Curriculum Vitae</h2></div>
+  <p class="section-lead" style="color:var(--mid);max-width:600px;">One-page CV: education, positions, grants, and selected publications. <a href="assets/pdf/Gourmelen_CV.pdf" target="_blank" class="link-accent">Download CV (PDF) ↗</a></p>
 </section>
 
 <!-- ═══ TEACHING / TALKS / SERVICE — moved to their own page ══════ -->
 <section id="service-teaser" style="padding:44px 0;border-top:1px solid var(--border);">
-  <div class="section-header"><span class="section-num">04</span><h2 class="section-title">Teaching, Talks &amp; Service</h2></div>
-  <p style="font-size:13px;color:var(--mid);line-height:1.9;max-width:600px;">Over 300 hours of university teaching, invited talks, and peer review / chairing work for robotics and HRI conferences. <a href="service.html" class="link-accent">Full details on a dedicated page →</a></p>
+  <div class="section-header"><span class="section-num">08</span><h2 class="section-title">Teaching, Talks &amp; Service</h2></div>
+  <p class="section-lead" style="color:var(--mid);max-width:600px;">Over 300 hours of university teaching, invited talks, and peer review / chairing work for robotics and HRI conferences. <a href="service.html" class="link-accent">Full details on a dedicated page →</a></p>
 </section>
 
 <!-- ═══ VIDEO LAB ═══════════════════════════════════════════════
@@ -1360,7 +1372,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
      .video-placeholder below. No local video files needed.
      ════════════════════════════════════════════════════════════ -->
 <section id="video-lab" class="video-lab-section" style="border-top:1px solid var(--border);">
-  <div class="section-header"><span class="section-num">04.5</span><h2 class="section-title">Lab Videos</h2></div>
+  <div class="section-header"><span class="section-num">09</span><h2 class="section-title">Lab Videos</h2></div>
   <p class="video-lab-intro">Recent experiments, demos, and work-in-progress footage from the lab. Click a card to play.</p>
 
   <div class="video-grid-lab">
@@ -1440,8 +1452,8 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ WORK IN PROGRESS ════════════════════════════════════════ -->
 <section id="wip" class="wip-section" style="padding:52px 0;">
-  <div class="section-header"><span class="section-num">05</span><h2 class="section-title">Work in Progress</h2></div>
-  <p style="font-size:13px;color:var(--mid);line-height:1.9;max-width:600px;margin-bottom:20px;">Current lab work, shown early. Clips and short notes on the <a href="projects/wip.html" class="link-accent">WIP log →</a></p>
+  <div class="section-header"><span class="section-num">10</span><h2 class="section-title">Work in Progress</h2></div>
+  <p class="section-lead" style="color:var(--mid);max-width:600px;margin-bottom:20px;">Current lab work, shown early. Clips and short notes on the <a href="projects/wip.html" class="link-accent">WIP log →</a></p>
   <div class="pub-list">
 
     <div class="pub-item">
@@ -1485,7 +1497,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
 
 <!-- ═══ CONTACT ══════════════════════════════════════════════════ -->
 <section id="contact">
-  <div class="section-header"><span class="section-num">06</span><h2 class="section-title">Contact</h2></div>
+  <div class="section-header"><span class="section-num">11</span><h2 class="section-title">Contact</h2></div>
   <div class="contact-grid">
     <div>
       <!-- Photo frame: img fills the frame at z-index:1; placeholder SVG at z-index:0 behind it -->

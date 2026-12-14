@@ -1,6 +1,6 @@
 [
-  { "file": "teleoperation.html", "title": "7DoF Teleoperation &amp; Impedance Adaptation" },
-  { "file": "trajectory-learning.html", "title": "Human Trajectory &amp; Impedance Learning" },
+  { "file": "teleoperation.html", "title": "7DoF Teleoperation & Impedance Adaptation" },
+  { "file": "trajectory-learning.html", "title": "Human Trajectory & Impedance Learning" },
   { "file": "honda.html", "title": "Bimanual Avatar Teleoperation" },
   { "file": "miruoto.html", "title": "Miruoto — Seeing Sound at the Stadium" },
   { "file": "submarine.html", "title": "Reconfigurable AUV for Karst Exploration" },
