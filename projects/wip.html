@@ -187,6 +187,47 @@ footer a{color:var(--accent);text-decoration:none;}
        enlarges on click, same as the project page galleries.
        ═══════════════════════════════════════════════════════════ -->
 
+  <div class="month-entry" id="dec-2026">
+    <div class="month-header">
+      <span class="month-tag">Dec 2026</span>
+      <span class="month-title">Multi-robot control — humanoid + quadruped</span>
+    </div>
+    <p class="month-note">One operator station drives both a Unitree G1 humanoid and a Go2 quadruped. In follow mode, the robot you are not driving keeps the other one in view, giving the operator a third-person camera.</p>
+    <div class="image-wrap">
+      <img src="../assets/img/projects/wip-multirobot.webp" alt="Unitree Go2 quadruped following a G1 humanoid in the lab" loading="lazy" decoding="async" role="button" tabindex="0" aria-label="Enlarge" onclick="openLightbox(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(this);}"/>
+    </div>
+  </div>
+
+  <div class="month-entry">
+    <div class="month-header">
+      <span class="month-tag">Dec 2026</span>
+      <span class="month-title">Sensorless external force estimation on a humanoid</span>
+    </div>
+    <p class="month-note">Detecting and locating pushes on the G1 from its own motor readings and IMU only — no added force or torque sensors.</p>
+    <div class="image-wrap">
+      <img src="../assets/img/projects/wip-forces.webp" alt="Live dashboard locating a push on the G1 humanoid from motor readings" loading="lazy" decoding="async" role="button" tabindex="0" aria-label="Enlarge" onclick="openLightbox(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(this);}"/>
+    </div>
+  </div>
+
+  <div class="month-entry">
+    <div class="month-header">
+      <span class="month-tag">Dec 2026</span>
+      <span class="month-title">Full-body haptic feedback from a humanoid</span>
+    </div>
+    <p class="month-note">Rendering what the humanoid touches back onto the operator’s body, so contacts on the robot are felt by the person driving it.</p>
+  </div>
+
+  <div class="month-entry">
+    <div class="month-header">
+      <span class="month-tag">Dec 2026</span>
+      <span class="month-title">Human arm impedance estimation — simulation</span>
+    </div>
+    <p class="month-note">Estimating the teleoperator’s arm stiffness online from small probe forces on the leader handle, currently in simulation. The goal is stiffness labels for training impedance-aware VLA models (JSPS KAKENHI project).</p>
+    <div class="image-wrap">
+      <img src="../assets/img/projects/wip-impedance.webp" alt="MuJoCo simulation of a human arm holding a teleoperation handle, with estimated vs. true stiffness plots" loading="lazy" decoding="async" role="button" tabindex="0" aria-label="Enlarge" onclick="openLightbox(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(this);}"/>
+    </div>
+  </div>
+
   <div class="month-entry">
     <div class="month-header">
       <span class="month-tag">July 2026</span>

@@ -58,6 +58,7 @@
       '<li><a href="' + hashLink('video-lab') + '">Videos</a></li>' +
       '<li><a href="' + hashLink('wip') + '">WIP</a></li>' +
       '<li><a href="' + hashLink('contact') + '">Contact</a></li>' +
+      '<li><a href="' + root + 'assets/pdf/Gourmelen_CV.pdf" target="_blank">CV</a></li>' +
       '<li class="mobile-only"><a class="' + (isCurrent('about.html') ? 'active' : '') + '" href="' + root + 'about.html">Short Bio &#8599;</a></li>' +
       (onSidePage ? '<li class="mobile-only"><a class="' + (isCurrent('consulting.html') ? 'active' : '') + '" href="' + root + 'consulting.html">Consulting</a></li>' : '') +
       (onSidePage ? '<li class="mobile-only"><a class="' + (isCurrent('interprete.html') ? 'active' : '') + '" href="' + root + 'interprete.html">Interpr&#233;tariat FR-JP</a></li>' : '') +
