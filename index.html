@@ -135,11 +135,12 @@ section{padding:72px 0;border-top:1px solid var(--border);}
 /* Affiliations logo strip */
 .affil-row{margin-top:32px;}
 .affil-label{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
-.affil-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.affil-strip{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;padding:10px 6px 4px 0;overflow-x:auto;scrollbar-width:none;}
+.affil-strip::-webkit-scrollbar{display:none;}
 .affil-strip a{text-decoration:none;}
 .affil-item{
   display:flex;align-items:center;justify-content:center;
-  height:42px;padding:6px 16px;
+  height:42px;padding:6px 10px;flex:1 1 0;min-width:72px;
   background:#ffffff;border-radius:6px;
   border:1px solid var(--border);
   box-shadow:0 2px 8px var(--shadow);
@@ -147,7 +148,7 @@ section{padding:72px 0;border-top:1px solid var(--border);}
   position:relative;
 }
 .affil-item img{
-  height:20px;width:auto;max-width:100px;object-fit:contain;
+  height:20px;width:auto;max-width:100%;object-fit:contain;
   filter:grayscale(1);opacity:0.6;
   transition:filter 0.2s,opacity 0.2s;
   display:block;
@@ -156,7 +157,8 @@ section{padding:72px 0;border-top:1px solid var(--border);}
 .affil-item:hover img{filter:grayscale(0);opacity:1;}
 .affil-item.current{border-color:var(--accent);box-shadow:0 4px 16px rgba(0,153,170,0.18);}
 .affil-item.current img{filter:grayscale(0);opacity:1;}
-.affil-item.current::after{
+.affil-item.next{border-style:dashed;}
+.affil-item.current::after,.affil-item.next::after{
   content:'now';
   position:absolute;top:-8px;right:-6px;
   font-size:8px;letter-spacing:0.08em;text-transform:uppercase;
@@ -164,6 +166,7 @@ section{padding:72px 0;border-top:1px solid var(--border);}
   border-radius:3px;
   padding:2px 5px;line-height:1;
 }
+.affil-item.next::after{content:'2027';background:var(--muted);}
 /* Dark mode: white cards need to sit forward off the black bg like little
    printed badges rather than blending into a flat rectangle — drop the
    border in favor of a softer, wider shadow for separation. */
@@ -615,7 +618,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
   .course-item{grid-template-columns:1fr auto;gap:10px;}
   .showcase-grid{grid-template-columns:repeat(2,1fr);}
   .hero-meta{gap:24px;}
-  .affil-item{height:36px;padding:5px 12px;}
+  .affil-item{height:36px;padding:5px 8px;flex:0 0 auto;min-width:0;}
   .affil-item img{height:16px;}
   .meta-strip{grid-template-columns:1fr 1fr;}
   /* Raise the smallest uppercase labels to an 11px floor on phones —
@@ -943,7 +946,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
       <a class="affil-item current" href="#exp-keio" title="Keio University — current">
         <img src="assets/img/logos/keio.png" alt="Keio University"/>
       </a>
-      <a class="affil-item" href="#exp-utokyo" title="The University of Tokyo, Dept. of Mechanical Engineering, GV Lab — incoming 2027">
+      <a class="affil-item next" href="#exp-utokyo" title="The University of Tokyo, Dept. of Mechanical Engineering, GV Lab — incoming 2027">
         <img src="assets/img/logos/tokyo-u.png" alt="The University of Tokyo (incoming 2027)"/>
       </a>
     </div>
@@ -989,7 +992,7 @@ footer{padding:26px 0;border-top:1px solid var(--border);display:flex;justify-co
         <div class="pub-venue"><span class="pub-cat pub-cat-paper">Paper</span>IEEE-RAS Humanoids 2026 — Santa Clara, CA, USA</div>
         <div class="pub-title"><a href="projects/3arm.html">MESSPa: A Multi-modal Embodiment Stimulation Shoulder Pad for Preserving the Sense of Agency in a Detachable Robotic Arm</a></div>
         <div class="pub-authors">V. Vimolmongkolporn, <strong>G. Gourmelen</strong>, Y. Iwasaki, H. Iwata · Waseda University</div>
-        <a href="https://guillaumegourmelen.github.io/messpa/" target="_blank" class="pub-link">Project page ↗</a> <a href="https://arxiv.org/abs/2611.00509" target="_blank" class="pub-link">Preprint · arXiv:2611.00509 ↗</a> <a href="https://2025.worldhaptics.org/work-in-progress-papers/" target="_blank" class="pub-link">Also presented as a poster at IEEE World Haptics 2025 (WHC 2025), Suwon, no. WP1.25 ↗</a> <a href="https://ac.rsj-web.org/2024/" target="_blank" class="pub-link">Also presented at RSJ2024 (national conference, Japan), no. 2G2-02 ↗</a> <span style="color:var(--muted);font-size:11px;">(RSJ proceedings, members-only)</span>
+        <a href="https://guillaumegourmelen.github.io/messpa/" target="_blank" class="pub-link">Project page ↗</a> <a href="https://arxiv.org/abs/2611.00509" target="_blank" class="pub-link">Preprint · arXiv:2611.00509 ↗</a> <a href="assets/pdf/MESSPa_Humanoids2026_poster.pdf" target="_blank" class="pub-link">Poster (PDF) ↗</a> <a href="https://ras.papercept.net/conferences/conferences/ICHR26/program/ICHR26_ProgramAtAGlanceWeb.html#wi12" target="_blank" class="pub-link">Presented Dec 9 · Interactive session WI12 ↗</a> <a href="https://2025.worldhaptics.org/work-in-progress-papers/" target="_blank" class="pub-link">Also presented as a poster at IEEE World Haptics 2025 (WHC 2025), Suwon, no. WP1.25 ↗</a> <a href="https://ac.rsj-web.org/2024/" target="_blank" class="pub-link">Also presented at RSJ2024 (national conference, Japan), no. 2G2-02 ↗</a> <span style="color:var(--muted);font-size:11px;">(RSJ proceedings, members-only)</span>
         <button class="pub-cite-btn" onclick="copyCite(this,'@inproceedings{vimolmongkolporn2026messpa,\n  author={Vimolmongkolporn, V. and Gourmelen, G. and Iwasaki, Y. and Iwata, H.},\n  title={MESSPa: A Multi-modal Embodiment Stimulation Shoulder Pad for Preserving the Sense of Agency in a Detachable Robotic Arm},\n  booktitle={IEEE-RAS International Conference on Humanoid Robots (Humanoids)},\n  year={2026}\n}')"><svg width="11" height="11" viewBox="0 0 14 14" fill="none"><rect x="1" y="4" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.2"/><path d="M4 4V2a1 1 0 011-1h7a1 1 0 011 1v7a1 1 0 01-1 1h-2" stroke="currentColor" stroke-width="1.2"/></svg>BibTeX</button>
       </div>
     </div>
